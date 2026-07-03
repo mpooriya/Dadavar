@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-author="mpooriya" data-designer="mpooriya">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>آکادمی دادآور | آموزش تخصصی آزمون وکالت، قضاوت و سردفتری</title>
+  <meta name="description" content="آکادمی دادآور — بزرگ‌ترین مرجع آموزش آنلاین آزمون‌های حقوقی. دوره‌های تخصصی وکالت، قضاوت و سردفتری با اساتید برتر و بالاترین نرخ قبولی." />
+  <meta name="author" content="mpooriya" />
+  <!-- طراحی و توسعه: mpooriya — نمونه‌کار طراحی سایت آموزشی -->
+  <meta name="designer" content="mpooriya" />
+  <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%230e2148'/><text x='50' y='72' font-size='56' text-anchor='middle'>⚖️</text></svg>" />
+  <style>
+    :root{
+      --navy:#0e2148; --navy-2:#152c5e; --navy-soft:#1c3670; --ink:#0a1836;
+      --bg:#ffffff; --bg-soft:#f4f6fb; --surface:#ffffff; --surface-2:#eef1f8;
+      --line:rgba(14,33,72,.10); --line-strong:rgba(14,33,72,.18);
+      --text:#12203f; --text-soft:#4a5876; --text-dim:#8390ab;
+      --gold:#caa14e; --gold-2:#e0be6a; --gold-deep:#a9822f;
+      --grad-gold:linear-gradient(135deg,#e0be6a 0%,#caa14e 55%,#a9822f 100%);
+      --grad-navy:linear-gradient(135deg,#152c5e 0%,#0e2148 100%);
+      --shadow:0 18px 44px rgba(14,33,72,.14);
+      --shadow-sm:0 8px 22px rgba(14,33,72,.10);
+      --radius:16px; --radius-sm:11px; --maxw:1200px;
+      --font:'Vazirmatn',system-ui,-apple-system,sans-serif;
+    }
+    *{margin:0;padding:0;box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{font-family:var(--font);background:var(--bg);color:var(--text);line-height:1.85;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}
+    ul{list-style:none}
+    img{max-width:100%;display:block}
+    .container{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 22px}
+    section{padding:82px 0}
+    .eyebrow{display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:.5px;color:var(--gold-deep);
+      background:rgba(202,161,78,.12);border:1px solid rgba(202,161,78,.32);padding:6px 15px;border-radius:100px;margin-bottom:16px}
+    h1,h2,h3{line-height:1.4;font-weight:800}
+    .sec-head{text-align:center;max-width:620px;margin:0 auto 48px}
+    .sec-head h2{font-size:clamp(1.7rem,3.4vw,2.4rem);margin-bottom:12px}
+    .sec-head p{color:var(--text-soft)}
+    .gold{background:var(--grad-gold);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+    .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:12px;font-weight:700;
+      font-family:inherit;font-size:.98rem;cursor:pointer;border:1px solid transparent;transition:.25s;white-space:nowrap}
+    .btn-gold{background:var(--grad-gold);color:#2a1e05;box-shadow:0 10px 26px rgba(202,161,78,.36)}
+    .btn-gold:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(202,161,78,.5)}
+    .btn-navy{background:var(--navy);color:#fff}
+    .btn-navy:hover{background:var(--navy-2);transform:translateY(-2px)}
+    .btn-ghost{background:transparent;color:var(--navy);border-color:var(--line-strong)}
+    .btn-ghost:hover{border-color:var(--gold);color:var(--gold-deep)}
+    .btn-ghost-light{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}
+    .btn-ghost-light:hover{border-color:var(--gold);color:var(--gold-2)}
+
+    /* top gold bar */
+    .topbar{background:var(--grad-gold);color:#2a1e05;text-align:center;font-size:.86rem;padding:8px;font-weight:700}
+    .topbar b{font-weight:900}
+
+    /* nav */
+    .nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    .nav-inner{display:flex;align-items:center;gap:18px;height:74px}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.3rem;color:var(--navy);flex-shrink:0}
+    .brand .mark{width:42px;height:42px;border-radius:12px;background:var(--grad-navy);display:grid;place-items:center;font-size:1.3rem;box-shadow:var(--shadow-sm)}
+    .search{flex:1;max-width:340px;display:flex;align-items:center;gap:8px;background:var(--surface-2);border:1px solid var(--line);
+      border-radius:100px;padding:9px 16px;color:var(--text-dim)}
+    .search input{border:0;background:none;font-family:inherit;font-size:.9rem;color:var(--text);width:100%;outline:none}
+    .nav-links{display:flex;gap:24px;margin-inline-start:auto}
+    .nav-links a{color:var(--text-soft);font-weight:600;font-size:.95rem;transition:.2s}
+    .nav-links a:hover{color:var(--gold-deep)}
+    .nav-cta{display:flex;align-items:center;gap:10px;flex-shrink:0}
+    .icon-btn{position:relative;background:var(--surface);border:1px solid var(--line-strong);width:44px;height:44px;
+      border-radius:12px;font-size:1.15rem;cursor:pointer;display:grid;place-items:center;color:var(--navy)}
+    .icon-btn .count{position:absolute;top:-7px;inset-inline-start:-7px;background:var(--gold);color:#2a1e05;font-size:.72rem;
+      font-weight:800;min-width:20px;height:20px;border-radius:100px;display:grid;place-items:center;padding:0 5px}
+    .burger{display:none;background:none;border:0;color:var(--navy);font-size:1.5rem;cursor:pointer}
+
+    /* hero */
+    .hero{position:relative;background:var(--grad-navy);color:#fff;overflow:hidden;padding:74px 0 84px}
+    .hero::before{content:"";position:absolute;inset:0;background:
+      radial-gradient(700px 400px at 88% -5%,rgba(202,161,78,.24),transparent 60%),
+      radial-gradient(600px 400px at 5% 110%,rgba(202,161,78,.12),transparent 60%)}
+    .hero-grid{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+    .hero h1{font-size:clamp(2.1rem,4.8vw,3.4rem);margin-bottom:18px;color:#fff}
+    .hero p.lead{font-size:1.12rem;color:rgba(255,255,255,.82);margin-bottom:26px;max-width:520px}
+    .hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:30px}
+    .hero-stats{display:flex;gap:32px;flex-wrap:wrap}
+    .hero-stats .n{font-size:1.9rem;font-weight:900;color:var(--gold-2)}
+    .hero-stats .l{font-size:.84rem;color:rgba(255,255,255,.7)}
+    .hero-visual{position:relative;display:grid;place-items:center}
+    .hero-img{width:100%;max-width:420px;aspect-ratio:4/5;object-fit:cover;border-radius:20px;border:1px solid rgba(202,161,78,.35);
+      box-shadow:0 30px 70px rgba(0,0,0,.4)}
+    .countdown{position:absolute;bottom:-24px;inset-inline-start:-12px;background:#fff;color:var(--navy);border-radius:16px;
+      padding:14px 18px;box-shadow:var(--shadow);text-align:center;min-width:210px}
+    .countdown .lbl{font-size:.78rem;color:var(--text-dim);margin-bottom:6px}
+    .cd-row{display:flex;gap:8px;justify-content:center}
+    .cd-box{background:var(--surface-2);border-radius:9px;padding:6px 10px;min-width:46px}
+    .cd-box b{display:block;font-size:1.2rem;font-weight:900;color:var(--gold-deep);line-height:1.2}
+    .cd-box span{font-size:.66rem;color:var(--text-dim)}
+
+    /* trust badges under hero */
+    .badges{background:var(--ink);border-top:1px solid rgba(255,255,255,.06)}
+    .badges-row{display:flex;justify-content:space-around;flex-wrap:wrap;gap:18px;padding:22px 0}
+    .badges-row div{display:flex;align-items:center;gap:10px;color:rgba(255,255,255,.85);font-weight:600;font-size:.94rem}
+    .badges-row .ic{font-size:1.4rem}
+
+    /* categories */
+    .cats{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    .cat{position:relative;border-radius:var(--radius);overflow:hidden;min-height:230px;display:flex;align-items:flex-end;
+      box-shadow:var(--shadow-sm);transition:.28s}
+    .cat img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:.4s}
+    .cat::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(10,24,54,.92),rgba(10,24,54,.25))}
+    .cat:hover{transform:translateY(-6px)}
+    .cat:hover img{transform:scale(1.07)}
+    .cat .c-body{position:relative;padding:22px;color:#fff;width:100%}
+    .cat .c-body h3{font-size:1.3rem;margin-bottom:4px}
+    .cat .c-body p{font-size:.88rem;color:rgba(255,255,255,.8)}
+    .cat .c-body .more{display:inline-flex;align-items:center;gap:6px;margin-top:10px;color:var(--gold-2);font-weight:700;font-size:.9rem}
+
+    /* courses */
+    .courses{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+    .course{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+      display:flex;flex-direction:column;transition:.26s}
+    .course:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:rgba(202,161,78,.4)}
+    .course .thumb{position:relative;height:180px;overflow:hidden;background:var(--grad-navy)}
+    .course .thumb img{width:100%;height:100%;object-fit:cover;opacity:.92;transition:.4s}
+    .course:hover .thumb img{transform:scale(1.06)}
+    .course .off{position:absolute;top:12px;inset-inline-start:12px;background:var(--grad-gold);color:#2a1e05;font-size:.76rem;
+      font-weight:800;padding:4px 12px;border-radius:100px}
+    .course .lvl{position:absolute;top:12px;inset-inline-end:12px;background:rgba(10,24,54,.82);color:#fff;font-size:.74rem;
+      font-weight:600;padding:4px 12px;border-radius:100px}
+    .course .body{padding:20px;display:flex;flex-direction:column;gap:9px;flex:1}
+    .course .teacher{display:flex;align-items:center;gap:8px;font-size:.85rem;color:var(--text-soft)}
+    .course .teacher .av{width:26px;height:26px;border-radius:50%;background:var(--grad-navy);color:#fff;display:grid;place-items:center;font-size:.72rem;font-weight:700}
+    .course h3{font-size:1.12rem;line-height:1.5}
+    .course .meta{display:flex;gap:14px;color:var(--text-dim);font-size:.82rem;margin-top:2px}
+    .course .foot{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:12px;border-top:1px solid var(--line)}
+    .course .stars{color:var(--gold);font-size:.82rem}
+    .course .price{text-align:start}
+    .course .price .old{font-size:.78rem;color:var(--text-dim);text-decoration:line-through;display:block}
+    .course .price .new{font-weight:900;color:var(--navy);font-size:1.05rem}
+    .course .price .new small{font-size:.72rem;font-weight:600;color:var(--text-dim)}
+
+    /* why */
+    .why{background:var(--bg-soft)}
+    .why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+    .why-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px 22px;text-align:center;transition:.25s}
+    .why-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-sm)}
+    .why-card .ic{width:60px;height:60px;margin:0 auto 16px;border-radius:16px;background:rgba(202,161,78,.14);
+      border:1px solid rgba(202,161,78,.3);display:grid;place-items:center;font-size:1.7rem}
+    .why-card h4{font-size:1.08rem;margin-bottom:8px}
+    .why-card p{color:var(--text-soft);font-size:.92rem}
+
+    /* stats band */
+    .statband{background:var(--grad-navy);color:#fff;position:relative;overflow:hidden}
+    .statband::before{content:"";position:absolute;inset:0;background:radial-gradient(600px 300px at 80% 0,rgba(202,161,78,.2),transparent 60%)}
+    .stat-grid{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:22px;text-align:center}
+    .stat-grid .n{font-size:2.6rem;font-weight:900;color:var(--gold-2);line-height:1.2}
+    .stat-grid .l{color:rgba(255,255,255,.8);font-size:.94rem}
+
+    /* about */
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+    .about-visual{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);aspect-ratio:1/.85}
+    .about-visual img{width:100%;height:100%;object-fit:cover}
+    .about h2{font-size:clamp(1.6rem,3.3vw,2.3rem);margin-bottom:16px}
+    .about p{color:var(--text-soft);margin-bottom:16px}
+    .about .checks{display:grid;gap:12px;margin-top:8px}
+    .about .checks li{display:flex;gap:10px;align-items:flex-start;font-weight:600}
+    .about .checks .ck{flex-shrink:0;width:26px;height:26px;border-radius:8px;background:var(--grad-gold);color:#2a1e05;display:grid;place-items:center;font-weight:900;font-size:.85rem}
+
+    /* instructors */
+    .teachers{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+    .teacher-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px 20px;text-align:center;transition:.25s}
+    .teacher-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-sm)}
+    .teacher-card .av{width:84px;height:84px;margin:0 auto 14px;border-radius:50%;background:var(--grad-navy);color:#fff;
+      display:grid;place-items:center;font-size:1.7rem;font-weight:800;border:3px solid var(--gold-2)}
+    .teacher-card h4{font-size:1.08rem}
+    .teacher-card .role{color:var(--gold-deep);font-size:.86rem;font-weight:700;margin-top:2px}
+    .teacher-card .desc{color:var(--text-dim);font-size:.85rem;margin-top:8px}
+
+    /* testimonials */
+    .tst{background:var(--bg-soft)}
+    .tst-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    .tst-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow-sm)}
+    .tst-card .rank{display:inline-block;background:var(--grad-gold);color:#2a1e05;font-weight:800;font-size:.8rem;padding:4px 12px;border-radius:100px;margin-bottom:14px}
+    .tst-card p{color:var(--text-soft);font-size:.95rem;margin-bottom:16px}
+    .tst-card .who{display:flex;align-items:center;gap:11px}
+    .tst-card .who .av{width:44px;height:44px;border-radius:50%;background:var(--grad-navy);color:#fff;display:grid;place-items:center;font-weight:700}
+
+    /* faq */
+    .faq{max-width:820px;margin:0 auto;display:grid;gap:12px}
+    .faq-item{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-sm);overflow:hidden}
+    .faq-q{width:100%;text-align:start;background:none;border:0;font-family:inherit;font-size:1rem;font-weight:700;color:var(--text);
+      padding:18px 22px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px}
+    .faq-q .pl{color:var(--gold-deep);font-size:1.3rem;transition:.25s;flex-shrink:0}
+    .faq-item.open .pl{transform:rotate(45deg)}
+    .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--text-soft)}
+    .faq-a p{padding:0 22px 18px}
+
+    /* cta */
+    .cta{position:relative;background:var(--grad-navy);color:#fff;border-radius:24px;padding:60px 40px;text-align:center;overflow:hidden}
+    .cta::before{content:"";position:absolute;inset:0;background:radial-gradient(500px 300px at 50% -20%,rgba(202,161,78,.28),transparent 60%)}
+    .cta>*{position:relative}
+    .cta h2{font-size:clamp(1.7rem,3.6vw,2.5rem);margin-bottom:14px}
+    .cta p{font-size:1.1rem;color:rgba(255,255,255,.85);margin-bottom:28px}
+
+    /* footer */
+    footer{background:var(--ink);color:#cdd6ea;padding:56px 0 24px}
+    .foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1.2fr;gap:34px;margin-bottom:40px}
+    .foot-grid h4{margin-bottom:16px;font-size:1rem;color:#fff}
+    .foot-grid a{display:block;color:#a9b4cf;font-size:.92rem;margin-bottom:9px;transition:.2s}
+    .foot-grid a:hover{color:var(--gold-2)}
+    .foot-grid p{color:#a9b4cf;font-size:.92rem;max-width:280px}
+    .enamad{display:flex;gap:10px;margin-top:12px}
+    .enamad span{width:64px;height:64px;border-radius:10px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);
+      display:grid;place-items:center;font-size:.68rem;color:#8390ab;text-align:center;line-height:1.3}
+    .foot-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:22px;display:flex;justify-content:space-between;
+      flex-wrap:wrap;gap:12px;color:#8390ab;font-size:.86rem}
+    .foot-bottom a{color:var(--gold-2);font-weight:800}
+
+    .reveal{opacity:0;transform:translateY(22px);transition:.7s cubic-bezier(.2,.7,.2,1)}
+    .reveal.in{opacity:1;transform:none}
+
+    @media(max-width:980px){
+      .hero-grid,.about-grid{grid-template-columns:1fr}
+      .hero-visual{order:-1}
+      .cats,.courses,.tst-grid{grid-template-columns:1fr 1fr}
+      .why-grid,.teachers,.stat-grid{grid-template-columns:1fr 1fr}
+      .nav-links,.search{display:none}
+      .burger{display:block}
+      .foot-grid{grid-template-columns:1fr 1fr}
+    }
+    @media(max-width:600px){
+      .cats,.courses,.tst-grid,.why-grid,.teachers{grid-template-columns:1fr}
+      .stat-grid{grid-template-columns:1fr 1fr}
+    }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">🎓 تخفیف ویژه‌ی ثبت‌نام دوره‌های آزمون <b>وکالت ۱۴۰۵</b> — فقط تا پایان هفته</div>
+
+  <!-- NAV -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#" class="brand"><span class="mark">⚖️</span> دادآور</a>
+      <div class="search">🔍 <input placeholder="جستجوی دوره، استاد یا آزمون..." /></div>
+      <nav class="nav-links">
+        <a href="#courses">دوره‌ها</a>
+        <a href="#cats">رشته‌ها</a>
+        <a href="#teachers">اساتید</a>
+        <a href="#faq">سوالات</a>
+        <a href="#contact">تماس</a>
+      </nav>
+      <div class="nav-cta">
+        <button class="icon-btn" title="سبد خرید">🛒<span class="count">۲</span></button>
+        <a href="#contact" class="btn btn-navy">ورود / ثبت‌نام</a>
+        <button class="burger" aria-label="منو">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow" style="color:var(--gold-2);background:rgba(202,161,78,.15);border-color:rgba(202,161,78,.4)">◆ مرجع تخصصی آزمون‌های حقوقی</span>
+        <h1>مسیر <span class="gold">قبولی</span> شما در آزمون وکالت از اینجا شروع می‌شود</h1>
+        <p class="lead">دوره‌های جامع و ضربتی وکالت، قضاوت و سردفتری با تدریس اساتید برتر، جزوات به‌روز و آزمون‌های شبیه‌ساز — همه در یک پلتفرم.</p>
+        <div class="hero-actions">
+          <a href="#courses" class="btn btn-gold">مشاهده‌ی دوره‌ها →</a>
+          <a href="#about" class="btn btn-ghost-light">درباره‌ی آکادمی</a>
+        </div>
+        <div class="hero-stats">
+          <div><div class="n">+۱۲٬۰۰۰</div><div class="l">دانشجوی فعال</div></div>
+          <div><div class="n">٪۸۷</div><div class="l">نرخ قبولی</div></div>
+          <div><div class="n">۴۸</div><div class="l">رتبه‌ی زیر ۱۰۰</div></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img class="hero-img" src="images/hero.jpg" alt="مجسمه‌ی الهه‌ی عدالت" />
+        <div class="countdown">
+          <div class="lbl">⏳ پایان ثبت‌نام دوره‌ی ضربتی</div>
+          <div class="cd-row" id="cd">
+            <div class="cd-box"><b id="cd-d">۰۰</b><span>روز</span></div>
+            <div class="cd-box"><b id="cd-h">۰۰</b><span>ساعت</span></div>
+            <div class="cd-box"><b id="cd-m">۰۰</b><span>دقیقه</span></div>
+            <div class="cd-box"><b id="cd-s">۰۰</b><span>ثانیه</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BADGES -->
+  <div class="badges">
+    <div class="container badges-row">
+      <div><span class="ic">🎥</span> کلاس‌های آنلاین و آفلاین</div>
+      <div><span class="ic">📚</span> جزوات و منابع به‌روز</div>
+      <div><span class="ic">📝</span> آزمون‌های شبیه‌ساز</div>
+      <div><span class="ic">👨‍🏫</span> مشاوره‌ی اختصاصی</div>
+    </div>
+  </div>
+
+  <!-- CATEGORIES -->
+  <section id="cats">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="eyebrow">رشته‌های آزمون</span>
+        <h2>به دنبال کدام آزمون هستید؟</h2>
+        <p>مسیر آموزشی هر رشته را مرحله‌به‌مرحله تا قبولی همراهی می‌کنیم.</p>
+      </div>
+      <div class="cats">
+        <a href="#courses" class="cat reveal"><img src="images/cat-vekalat.jpg" alt="وکالت" /><div class="c-body"><h3>آزمون وکالت</h3><p>دوره‌های جامع و ضربتی کانون و اسکودا</p><span class="more">مشاهده‌ی دوره‌ها ←</span></div></a>
+        <a href="#courses" class="cat reveal"><img src="images/cat-ghaza.jpg" alt="قضاوت" /><div class="c-body"><h3>آزمون قضاوت</h3><p>آماده‌سازی تخصصی آزمون تصدی قضا</p><span class="more">مشاهده‌ی دوره‌ها ←</span></div></a>
+        <a href="#courses" class="cat reveal"><img src="images/cat-sardaftari.jpg" alt="سردفتری" /><div class="c-body"><h3>آزمون سردفتری</h3><p>دوره‌های اسناد رسمی و دفتریاری</p><span class="more">مشاهده‌ی دوره‌ها ←</span></div></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- COURSES -->
+  <section id="courses" class="why" style="background:var(--bg-soft)">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="eyebrow">دوره‌های محبوب</span>
+        <h2>دوره‌های پرطرفدار دادآور</h2>
+        <p>منتخب دوره‌هایی که بیشترین قبولی را داشته‌اند.</p>
+      </div>
+      <div class="courses" id="grid"></div>
+      <div style="text-align:center;margin-top:38px" class="reveal"><a href="#" class="btn btn-ghost">مشاهده‌ی همه‌ی دوره‌ها</a></div>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section>
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="eyebrow">چرا دادآور؟</span>
+        <h2>چیزی که ما را متفاوت می‌کند</h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-card reveal"><div class="ic">👨‍⚖️</div><h4>اساتید رتبه‌دار</h4><p>تدریس توسط وکلا و قضات با تجربه و رتبه‌های برتر آزمون.</p></div>
+        <div class="why-card reveal"><div class="ic">📊</div><h4>برنامه‌ریزی شخصی</h4><p>برنامه‌ی مطالعاتی اختصاصی متناسب با زمان و سطح شما.</p></div>
+        <div class="why-card reveal"><div class="ic">🔁</div><h4>دسترسی مادام‌العمر</h4><p>ویدئوها همیشه در دسترس‌اند؛ هر زمان بخواهید مرور کنید.</p></div>
+        <div class="why-card reveal"><div class="ic">🎯</div><h4>آزمون شبیه‌ساز</h4><p>آزمون‌های استاندارد با تحلیل و کارنامه‌ی دقیق عملکرد.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="statband">
+    <div class="container">
+      <div class="stat-grid">
+        <div class="reveal"><div class="n">۱۲K+</div><div class="l">دانشجوی موفق</div></div>
+        <div class="reveal"><div class="n">٪۸۷</div><div class="l">نرخ قبولی</div></div>
+        <div class="reveal"><div class="n">۲۵۰+</div><div class="l">ساعت آموزش</div></div>
+        <div class="reveal"><div class="n">۳۰+</div><div class="l">استاد مجرب</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about">
+    <div class="container about-grid">
+      <div class="about-visual reveal"><img src="images/about.jpg" alt="کتابخانه‌ی حقوقی آکادمی دادآور" /></div>
+      <div class="about reveal">
+        <span class="eyebrow">درباره‌ی آکادمی</span>
+        <h2>دانش حقوقی، در دستان اساتید بزرگ</h2>
+        <p>آکادمی دادآور با هدف ارائه‌ی آموزشی اصولی و کاربردی برای آزمون‌های حقوقی تأسیس شد. ما باور داریم قبولی، حاصل برنامه‌ریزی درست و منابع دقیق است.</p>
+        <ul class="checks">
+          <li><span class="ck">✓</span> بیش از یک دهه تجربه در آموزش آزمون‌های حقوقی</li>
+          <li><span class="ck">✓</span> جزوات و منابع به‌روزرسانی‌شده با آخرین تغییرات قوانین</li>
+          <li><span class="ck">✓</span> پشتیبانی آموزشی و پاسخ به سوالات دانشجویان</li>
+          <li><span class="ck">✓</span> نرخ قبولی بالاتر از میانگین کشوری</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSTRUCTORS -->
+  <section id="teachers" class="why" style="background:var(--bg-soft)">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="eyebrow">تیم اساتید</span>
+        <h2>از بهترین‌ها بیاموزید</h2>
+      </div>
+      <div class="teachers">
+        <div class="teacher-card reveal"><div class="av">د.م</div><h4>دکتر مرادی</h4><div class="role">حقوق مدنی</div><div class="desc">وکیل پایه‌یک دادگستری، مدرس دانشگاه</div></div>
+        <div class="teacher-card reveal"><div class="av">د.ا</div><h4>دکتر احمدی</h4><div class="role">آیین دادرسی</div><div class="desc">قاضی بازنشسته با ۲۰ سال سابقه</div></div>
+        <div class="teacher-card reveal"><div class="av">د.ک</div><h4>دکتر کریمی</h4><div class="role">حقوق جزا</div><div class="desc">وکیل و پژوهشگر حقوق کیفری</div></div>
+        <div class="teacher-card reveal"><div class="av">د.ر</div><h4>دکتر رستمی</h4><div class="role">حقوق تجارت</div><div class="desc">مشاور حقوقی شرکت‌ها و مدرس</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="tst">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="eyebrow">قبول‌شدگان ما</span>
+        <h2>روایت موفقیت دانشجویان</h2>
+      </div>
+      <div class="tst-grid">
+        <div class="tst-card reveal"><span class="rank">رتبه‌ی ۱۲ آزمون وکالت</span><p>«برنامه‌ریزی دقیق و جزوات دادآور باعث شد بتونم توی کمترین زمان بهترین نتیجه رو بگیرم. واقعاً مدیون اساتیدشم.»</p><div class="who"><span class="av">س.ن</span><div><strong>سارا نوری</strong><div style="font-size:.82rem;color:var(--text-dim)">قبولی وکالت ۱۴۰۴</div></div></div></div>
+        <div class="tst-card reveal"><span class="rank">رتبه‌ی ۳۴ آزمون قضاوت</span><p>«آزمون‌های شبیه‌ساز فوق‌العاده بودن. دقیقاً حس آزمون اصلی رو داشتن و اعتماد‌به‌نفسم رو بالا بردن.»</p><div class="who"><span class="av">م.ح</span><div><strong>محمد حسینی</strong><div style="font-size:.82rem;color:var(--text-dim)">قبولی قضاوت ۱۴۰۴</div></div></div></div>
+        <div class="tst-card reveal"><span class="rank">رتبه‌ی ۷ آزمون سردفتری</span><p>«پشتیبانی و پاسخ‌گویی به سوالاتم عالی بود. هر وقت گیر می‌کردم، سریع کمکم می‌کردن.»</p><div class="who"><span class="av">ز.ک</span><div><strong>زهرا کاظمی</strong><div style="font-size:.82rem;color:var(--text-dim)">قبولی سردفتری ۱۴۰۴</div></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="eyebrow">سوالات متداول</span>
+        <h2>پاسخ سوالات شما</h2>
+      </div>
+      <div class="faq reveal">
+        <div class="faq-item"><button class="faq-q">دوره‌ها به‌صورت آنلاین برگزار می‌شوند یا آفلاین؟ <span class="pl">+</span></button><div class="faq-a"><p>هر دو حالت وجود دارد. کلاس‌ها به‌صورت زنده برگزار می‌شوند و ویدئوی ضبط‌شده هم برای مشاهده‌ی همیشگی در پنل شما قرار می‌گیرد.</p></div></div>
+        <div class="faq-item"><button class="faq-q">آیا بعد از خرید دوره، جزوه هم دریافت می‌کنم؟ <span class="pl">+</span></button><div class="faq-a"><p>بله، جزوات کامل و به‌روز هر دوره به‌صورت فایل قابل دانلود در پنل کاربری شما در دسترس خواهد بود.</p></div></div>
+        <div class="faq-item"><button class="faq-q">اگر از دوره راضی نبودم، امکان بازگشت وجه هست؟ <span class="pl">+</span></button><div class="faq-a"><p>بله، تا ۷ روز پس از خرید و در صورت مشاهده‌ی کمتر از ۲۰٪ محتوا، مبلغ به‌طور کامل بازگردانده می‌شود.</p></div></div>
+        <div class="faq-item"><button class="faq-q">پشتیبانی برای پاسخ به سوالات درسی وجود دارد؟ <span class="pl">+</span></button><div class="faq-a"><p>بله، تیم پشتیبانی آموزشی و اساتید از طریق پنل و گروه‌های اختصاصی به سوالات شما پاسخ می‌دهند.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact">
+    <div class="container">
+      <div class="cta reveal">
+        <h2>همین امروز مسیر قبولی‌ات را شروع کن</h2>
+        <p>یک جلسه‌ی مشاوره‌ی رایگان با کارشناسان ما رزرو کن و بهترین دوره را انتخاب کن.</p>
+        <a href="tel:02100000000" class="btn btn-gold">دریافت مشاوره‌ی رایگان →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="foot-grid">
+        <div>
+          <a href="#" class="brand" style="color:#fff;margin-bottom:14px"><span class="mark">⚖️</span> آکادمی دادآور</a>
+          <p>مرجع تخصصی آموزش آنلاین آزمون‌های حقوقی وکالت، قضاوت و سردفتری.</p>
+          <div class="enamad"><span>نماد<br>اعتماد</span><span>ساماندهی</span></div>
+        </div>
+        <div><h4>دوره‌ها</h4><a href="#courses">آزمون وکالت</a><a href="#courses">آزمون قضاوت</a><a href="#courses">آزمون سردفتری</a><a href="#courses">دوره‌های ضربتی</a></div>
+        <div><h4>دسترسی سریع</h4><a href="#about">درباره‌ی ما</a><a href="#teachers">اساتید</a><a href="#faq">سوالات متداول</a><a href="#contact">تماس با ما</a></div>
+        <div><h4>ارتباط با ما</h4><a href="tel:02100000000">۰۲۱ - ۰۰۰۰۰۰۰۰</a><a href="mailto:info@dadavar.ir">info@dadavar.ir</a><a href="#">تهران، خیابان ولیعصر</a><a href="#">اینستاگرام · تلگرام</a></div>
+      </div>
+      <div class="foot-bottom">
+        <span>© ۱۴۰۴ آکادمی دادآور — تمامی حقوق محفوظ است.</span>
+        <span>طراحی و توسعه توسط <a href="#">mpooriya</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== signature: mpooriya ===== -->
+  <div hidden aria-hidden="true" style="display:none !important">طراحی و توسعه‌ی این نمونه‌کار توسط mpooriya — © mpooriya</div>
+
+  <script>
+    /* signature */ console.log('%c◆ طراحی و توسعه: mpooriya','color:#caa14e;font-size:14px;font-weight:bold');
+    window.__author='mpooriya';
+
+    const fa=n=>n.toLocaleString('fa-IR');
+    const courses=[
+      {t:'دوره‌ی جامع آزمون وکالت ۱۴۰۵',cat:'وکالت',teacher:'دکتر مرادی',ini:'د.م',hours:180,old:8900000,price:5900000,off:34,rate:'★★★★★',lvl:'جامع',img:'cat-vekalat.jpg'},
+      {t:'دوره‌ی ضربتی حقوق مدنی',cat:'وکالت',teacher:'دکتر احمدی',ini:'د.ا',hours:64,old:3200000,price:2400000,off:25,rate:'★★★★★',lvl:'ضربتی',img:'books.jpg'},
+      {t:'آماده‌سازی آزمون قضاوت',cat:'قضاوت',teacher:'دکتر کریمی',ini:'د.ک',hours:210,old:9800000,price:6900000,off:30,rate:'★★★★☆',lvl:'جامع',img:'cat-ghaza.jpg'},
+      {t:'حقوق جزای اختصاصی',cat:'قضاوت',teacher:'دکتر کریمی',ini:'د.ک',hours:48,old:2600000,price:1900000,off:27,rate:'★★★★★',lvl:'تخصصی',img:'cat-vekalat.jpg'},
+      {t:'دوره‌ی کامل سردفتری اسناد رسمی',cat:'سردفتری',teacher:'دکتر رستمی',ini:'د.ر',hours:120,old:5400000,price:3900000,off:28,rate:'★★★★★',lvl:'جامع',img:'cat-sardaftari.jpg'},
+      {t:'تحلیل تست‌های آیین دادرسی مدنی',cat:'وکالت',teacher:'دکتر احمدی',ini:'د.ا',hours:36,old:1800000,price:1290000,off:28,rate:'★★★★☆',lvl:'تست‌محور',img:'books.jpg'},
+    ];
+    document.getElementById('grid').innerHTML=courses.map(c=>`
+      <div class="course">
+        <div class="thumb"><img src="images/${c.img}" alt="${c.t}" loading="lazy" /><span class="off">${fa(c.off)}٪ تخفیف</span><span class="lvl">${c.lvl}</span></div>
+        <div class="body">
+          <div class="teacher"><span class="av">${c.ini}</span> ${c.teacher}</div>
+          <h3>${c.t}</h3>
+          <div class="meta"><span>⏱ ${fa(c.hours)} ساعت</span><span>📚 ${c.cat}</span></div>
+          <div class="foot">
+            <div class="stars">${c.rate}</div>
+            <div class="price"><span class="old">${fa(c.old)}</span><span class="new">${fa(c.price)} <small>تومان</small></span></div>
+          </div>
+        </div>
+      </div>`).join('');
+
+    // countdown to end of week (7 days from now for demo)
+    const target=new Date().getTime()+ (6*24*3600 + 13*3600 + 40*60)*1000;
+    const p2=n=>fa(String(n).padStart(2,'0'));
+    function tick(){
+      let d=target-Date.now(); if(d<0)d=0;
+      const days=Math.floor(d/86400000),h=Math.floor(d%86400000/3600000),m=Math.floor(d%3600000/60000),s=Math.floor(d%60000/1000);
+      document.getElementById('cd-d').textContent=p2(days);
+      document.getElementById('cd-h').textContent=p2(h);
+      document.getElementById('cd-m').textContent=p2(m);
+      document.getElementById('cd-s').textContent=p2(s);
+    }
+    tick(); setInterval(tick,1000);
+
+    // faq accordion
+    document.querySelectorAll('.faq-q').forEach(q=>q.addEventListener('click',()=>{
+      const item=q.parentElement, a=q.nextElementSibling, open=item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i=>{i.classList.remove('open');i.querySelector('.faq-a').style.maxHeight=null});
+      if(!open){item.classList.add('open');a.style.maxHeight=a.scrollHeight+'px'}
+    }));
+
+    // reveal
+    const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+    document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+    // mobile menu
+    document.querySelector('.burger').addEventListener('click',()=>{
+      const n=document.querySelector('.nav-links');const open=n.style.display==='flex';
+      n.style.cssText=open?'':'display:flex;position:absolute;top:74px;inset-inline:0;flex-direction:column;background:var(--surface);padding:18px 22px;gap:16px;border-bottom:1px solid var(--line);z-index:60';
+    });
+  </script>
+</body>
+</html>
